@@ -13,8 +13,9 @@ account and no tracking.
 
 ## What you need
 
-- A 64-bit Android phone with Android 10 or newer, and a strong fingerprint or
-  face unlock set up on it. FarMac asks for it before every connection.
+- A 64-bit Android phone with Android 10 or newer. Before every connection
+  FarMac asks for a strong fingerprint or face unlock, or for a password you
+  choose in the app.
 - **FarMac on your Mac or PC.** The app does nothing without it, and it is not
   offered for download yet.
 
